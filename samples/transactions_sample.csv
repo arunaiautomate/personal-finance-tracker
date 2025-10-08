@@ -1,0 +1,4 @@
+date,type,amount,category,description,source,recurring
+2025-09-01,Income,50000,Salary,September salary,Bank,No
+2025-09-02,Expense,250,Food,Lunch,Card,No
+2025-09-05,Expense,1200,Transport,Monthly pass,Card,No
